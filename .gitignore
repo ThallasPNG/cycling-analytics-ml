@@ -1,0 +1,20 @@
+# Données brutes et exports lourds
+Data/
+*.zip
+cohorte_cyclistes_synthetiques_100k.csv
+historique_complet_athlete.csv
+suivi_quotidien_pmc.csv
+
+# Fichiers hors-projet (autre projet course à pied)
+TimePredict1Key.py
+TimePredict3Key.py
+PROOFS_040810.pdf
+
+# Environnements et IDE
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
